@@ -1,0 +1,6 @@
+{
+  "name": "CRYPTEX: Shadow Protocol",
+  "description": "A cryptography and cybersecurity puzzle game featuring eight mathematical ciphers, password vaults, a simulated hacker terminal, time attack, and a 50-mission story campaign.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
